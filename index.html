@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190e2c">
+<meta name="robots" content="noindex">
+<title>ของขวัญปีใหม่ ✦</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff5ec;background:radial-gradient(ellipse at 50% 43%,#683d83 0,#341b51 38%,#180e2b 74%,#10091c);font-family:system-ui,sans-serif}
+main{min-height:100svh;display:grid;place-content:center;justify-items:center;text-align:center;padding:36px 12px;overflow:hidden;position:relative;isolation:isolate}
+small{letter-spacing:.34em;font:12px Georgia;color:#ffdeb7;letter-spacing:.32em}
+h1{font-size:clamp(26px,6vw,40px);font-weight:500;margin:12px 0 0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #ffdaab;outline-offset:5px}
+.gift-stage{position:relative;--box-height:clamp(295px,46svh,430px);display:grid;justify-items:center}
+#box{position:relative;display:grid;place-items:center;background:none;border:none;width:min(94vw,460px);height:var(--box-height);perspective:900px;--s:clamp(135px,min(44vw,23vh),207px);--z:calc(var(--s)/2)}
+#box:before{content:"";position:absolute;bottom:7%;width:78%;height:13%;background:radial-gradient(ellipse,#140424aa,transparent 70%);filter:blur(5px)}
+#box:after{content:"";position:absolute;width:87%;height:74%;border-radius:50%;border:1px solid #ffdfa12e;transform:rotate(-24deg);z-index:-1}
+.cube,.lid{width:var(--s);height:var(--s);transform-style:preserve-3d;position:relative}
+.cube{animation:float 5s ease-in-out infinite;transform:translateY(12%) rotateX(-17deg) rotateY(-31deg)}
+@keyframes float{50%{transform:translateY(6%) rotateX(-20deg) rotateY(-22deg)}}
+.face{position:absolute;inset:0;transform:rotateY(var(--a,0deg)) translateZ(var(--z));background:var(--silk),linear-gradient(130deg,#ca96ef,#9952c5 52%,#6b329e);border:1px solid #ffc2fc66;border-radius:4px;box-shadow:inset 0 13px 20px #38055375,inset 0 -3px 5px #f7c9ff44}
+.cube{--silk:linear-gradient(90deg,transparent 39%,#b76743 39%,#ffdfac 41%,#fff2d9 46%,#ffc68b 55%,#c47551 60%,#ffe4a7 61%,transparent 61%)}
+.side{--a:90deg;filter:brightness(.73)}
+.back{--a:180deg}.left{--a:-90deg}
+.lid{position:absolute;left:0;top:-4%;height:23%;transform:scale3d(1.055,1,1.055);transition:transform 1.1s cubic-bezier(.3,.05,.2,1),opacity .55s .5s}
+.lid .face{box-shadow:0 5px 8px #2c063f55,inset 0 2px 3px #fff4;background:var(--silk),linear-gradient(120deg,#efc5ff,#aa66da)}
+.top{position:absolute;inset:0;height:var(--s);transform:translateY(-50%) rotateX(90deg);background:var(--silk),linear-gradient(0deg,transparent 39%,#ffc28a 39%,#fff3cf 54%,#da875e 61%,transparent 61%),#ddb2fa;border-radius:4px}
+.bow{position:absolute;left:-8%;width:116%;top:0;transform:translateY(-79%) rotateX(15deg) translateZ(9px);overflow:visible}
+.open .lid{transform:translate3d(22%,-330%,20px) rotateZ(24deg);opacity:0}
+.open .cube{animation-play-state:paused}
+.open #box{background:radial-gradient(ellipse,#fff6cc,transparent 65%);transition:background .5s}
+.open main{opacity:0;transition:opacity .45s 1s}
+.pin{position:absolute;top:calc(var(--box-height)*.56);left:50%;transform:translate(-50%,-50%);z-index:2;display:flex;gap:4px;padding:6px;border-radius:15px;background:#29133ee6;box-shadow:0 5px 16px #17082355}
+.pin span{width:clamp(22px,6.5vw,32px);height:40px;display:grid;place-items:center;background:#39234e;border:1px solid #efdfff66;border-radius:9px;color:#ffdfb8;font-size:20px}
+.open .pin{visibility:hidden}
+.pin:focus-within span.current{border-color:#ffdda8;box-shadow:0 0 14px #ffcc8655}
+#pass{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:text}
+.panel{min-height:150px;width:min(90vw,360px)}
+#clue{background:#ffffff0c;border:1px solid #e9c6ff66;border-radius:30px;padding:9px 22px;color:#ffdfb8;min-height:44px}
+#ticket{position:relative;width:min(100%,300px);margin:12px auto 0;overflow:hidden;border-radius:16px;background:#ffebd4;color:#452052;box-shadow:0 8px 26px #16052466}
+#ticket p{display:grid;place-items:center;margin:0;height:94px;font-weight:600}
+#foil{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity .35s}
+#foil:focus-visible{outline:3px solid white;outline-offset:-5px}
+#ticket.revealed canvas{opacity:0;pointer-events:none}
+label{display:block;margin-bottom:10px;color:#f5e0ff}
+.row{display:flex;gap:8px;justify-content:center}
+input{width:65%;min-width:0;background:#170b29a3;border:1px solid #ead4ff66;border-radius:36px;padding:12px 18px;font-size:16px}
+#notice{margin:8px 0;color:#ffe0af;font-size:14px}
+.star{position:absolute;z-index:-1;color:#ffe0b4;animation:twinkle 3s infinite alternate ease-in-out;pointer-events:none}
+@keyframes twinkle{from{opacity:.18;transform:scale(.6)}to{opacity:.95;transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<small>✦　NEW YEAR　·　2027　✦</small>
+<div class="gift-stage">
+<button id="box" type="button" aria-label="เปิดกล่องของขวัญ" aria-controls="unlock">
+<span class="cube" aria-hidden="true">
+<span class="face"></span><span class="face side"></span><span class="face back"></span><span class="face left"></span>
+<span class="lid">
+<span class="face"></span><span class="face side"></span><span class="face back"></span><span class="face left"></span><span class="top"></span>
+<svg class="bow" viewBox="0 0 240 110">
+<defs>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff8e1"/><stop offset=".28" stop-color="#ffcf92"/><stop offset=".58" stop-color="#b75739"/><stop offset=".84" stop-color="#ffcb8c"/><stop offset="1" stop-color="#fff4cd"/></linearGradient>
+<g id="loop"><path fill="url(#gold)" d="M124 79Q79 54 40 89L57 91 54 108Q84 83 124 86Z"/><path fill="url(#gold)" d="M121 83C88 -3 30 -8 22 28S18 89 121 83"/><path fill="#873e36" d="M109 78C58 38 17 38 29 59Q41 80 109 78"/><path fill="#ffdc9b" d="M108 78Q48 55 33 64Q52 81 108 78"/></g>
+</defs><use href="#loop"/><use href="#loop" transform="translate(240) scale(-1 1)"/><rect fill="url(#gold)" x="103" y="60" width="34" height="33" rx="11"/>
+</svg></span></span></button>
+<div class="panel">
+<form hidden id="unlock">
+<div class="pin">
+  <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+  <input id="pass" aria-label="รหัสตัวเลขหกหลัก" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="one-time-code" required aria-describedby="notice">
+</div>
+<p id="notice" role="status"></p>
+<button id="clue" type="button" aria-expanded="false" aria-controls="ticket">✧ คำใบ้</button>
+<div id="ticket" hidden>
+  <p aria-live="polite"><span id="answer" aria-hidden="true">เลข 6 ตัวท้ายของเบอร์โทรศัพท์</span></p>
+  <canvas id="foil" width="600" height="188" tabindex="0" role="button" aria-label="ขูดบัตรเพื่อดูคำใบ้ หรือกด Enter เพื่อเปิด"></canvas>
+</div>
+</form></div></div>
+</main>
+<script src="sealed.js" defer></script>
+<script>
+(()=>{
+const q=id=>document.getElementById(id);
+const form=q('unlock'),input=q('pass'),notice=q('notice');
+const ticket=q('ticket'), foil=q('foil'), clue=q('clue');
+const ink=foil.getContext('2d',{willReadFrequently:true});
+const sheen=ink.createLinearGradient(0,0,600,188);
+['#a793cf','#f6deff','#c3a6ee','#f6deff','#ad8ed2'].forEach((color,i)=>sheen.addColorStop(i/4,color));
+ink.fillStyle=sheen;
+ink.fillRect(0,0,600,188);
+for(let i=0;i<5000;i++){
+  ink.fillStyle=i%2?'#fff6':'#59347430';
+  ink.fillRect(Math.random()*600,Math.random()*188,2,2);
+}
+ink.fillStyle='#472357';
+ink.font='600 32px system-ui';
+ink.textAlign='center';
+ink.fillText('✦  ขูดตรงนี้เพื่อดูคำใบ้  ✦',300,106);
+ink.globalCompositeOperation='destination-out';
+ink.lineCap='round';
+ink.lineWidth=64;
+let last=null;
+clue.onclick=()=>{
+  ticket.hidden=!ticket.hidden;
+  clue.setAttribute('aria-expanded',String(!ticket.hidden));
+  clue.textContent=ticket.hidden?'✧ คำใบ้':'ซ่อนคำใบ้';
+  if(!ticket.hidden)ticket.scrollIntoView({block:'nearest'});
+};
+function reveal(){
+  ticket.classList.add('revealed');
+  foil.tabIndex=-1;
+  q('answer').removeAttribute('aria-hidden');
+  last=null;
+}
+function scratch(e){
+  const rect=foil.getBoundingClientRect();
+  const x=(e.clientX-rect.left)*600/rect.width,y=(e.clientY-rect.top)*188/rect.height;
+  ink.beginPath();
+  ink.moveTo(last?.x??x,last?.y??y);
+  ink.lineTo(x+.01,y);
+  ink.stroke();
+  last={x,y};
+}
+foil.onpointerdown=e=>{
+  foil.setPointerCapture(e.pointerId);
+  scratch(e);
+};
+foil.onpointermove=e=>{if(last && foil.hasPointerCapture(e.pointerId))scratch(e)};
+foil.onlostpointercapture=()=>{
+  last=null;
+  const pixels=ink.getImageData(0,0,600,188).data;
+  let clear=0;
+  for(let i=3;i<pixels.length;i+=32)if(pixels[i]<128)clear++;
+  if(clear>pixels.length/32*.28)reveal();
+};
+foil.onkeydown=e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal();clue.focus()}
+};
+for(let i=0;i<88;i++){
+  const star=document.createElement('span');
+  star.className='star';star.setAttribute('aria-hidden','true');
+  star.textContent=i%6?'·':'✦';
+  star.style.cssText='top:'+Math.random()*100+'%;left:'+Math.random()*100+'%;font-size:'+(8+Math.random()*16)+'px;animation-delay:-'+Math.random()*4+'s';
+  document.querySelector('main').append(star);
+}
+const slots=document.querySelectorAll('.pin span');
+function paint(){
+  slots.forEach((slot,i)=>{
+    slot.textContent=i<input.value.length?'●':'';
+    slot.classList.toggle('current',i===input.value.length);
+  });
+}
+q('box').onclick=()=>{
+  form.hidden=false;paint();input.focus();
+};
+input.oninput=()=>{
+  input.value=input.value.replace(/[^0-9]/g,'').slice(0,6);
+  notice.textContent='';
+  paint();
+  if(input.value.length===6)form.requestSubmit();
+};
+form.onsubmit=async e=>{
+  e.preventDefault();
+  if(input.readOnly || input.value.length!==6)return;
+  if(typeof sealed==='undefined'||!crypto.subtle){
+    notice.textContent='เปิดไม่ได้ ลองโหลดหน้าอีกครั้งผ่าน HTTPS นะ';return;
+  }
+  input.readOnly=true;notice.textContent='กำลังเปิดกล่อง…';
+  try{
+    const bytes=Uint8Array.from(atob(sealed),c=>c.charCodeAt(0));
+    const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(input.value.trim().normalize('NFC')),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bytes.subarray(0,16),iterations:600000},material,{name:'AES-GCM',length:256},false,['decrypt']);
+    const clear=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.subarray(16,28)},key,bytes.subarray(28));
+    const {html,images}=JSON.parse(new TextDecoder().decode(clear));
+    const urls={};
+    for(const [name,data] of Object.entries(images)){
+      urls[name]=URL.createObjectURL(new Blob([Uint8Array.from(atob(data),c=>c.charCodeAt(0))],{type:'image/jpeg'}));
+    }
+    const story=html.replace(/images\/[\w-]+\.jpg/g,name=>urls[name]+'#'+name);
+    input.value='';notice.textContent='';document.body.classList.add('open');
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+      for(const star of document.querySelectorAll('.star')){
+        star.animate([{left:'50%',top:'45%',opacity:1,transform:'scale(2)'},{opacity:0}],{duration:1250,easing:'ease-out'});
+      }
+      await new Promise(resolve=>setTimeout(resolve,1480));
+    }
+    scrollTo(0,0);
+    document.open();document.write(story);document.close();
+  }catch(err){
+    notice.textContent=err.name==='OperationError'?'รหัสยังไม่ตรง ลองอีกครั้งนะ':'เปิดของขวัญไม่ได้ ลองโหลดหน้าใหม่อีกครั้งนะ';
+    input.readOnly=false;input.value='';paint();input.focus();
+  }
+};
+})();
+</script>
+</body></html>
